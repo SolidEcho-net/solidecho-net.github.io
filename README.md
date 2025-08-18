@@ -1,6 +1,6 @@
 ## SolidEcho.net
 
-Simple website hosted on GitHub
+Simple website hosted on GitHub.
 
 ## Run locally
 
